@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Message 🎁</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            background:black;
+            overflow:hidden;
+            width:100vw;
+            height:100vh;
+        }
+
+        video{
+            position:fixed;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            object-fit:cover;
+        }
+    </style>
+</head>
+<body>
+
+    <video autoplay loop muted playsinline id="bgVideo">
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <audio loop id="bgMusic">
+        <source src="song_Ringtone.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const music = document.getElementById("bgMusic");
+
+        document.body.addEventListener("click", () => {
+            music.play();
+        }, { once: true });
+    </script>
+
+</body>
+</html>
